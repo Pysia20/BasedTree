@@ -8,36 +8,38 @@
 </head>
 <body>
     <h1>Send gifts!!!</h1>
-    <p id="count">0 msg!</p>
-    <p id="hint" hidden>tap the tree where you want your gift!</p>
+    <p id="count">gifts: :c</p>
+    <p id="hint" hidden>tap a place on the tree to place it there!</p>
     <dialog id="writeBox">
-        <form id="form">
-            <h2>gimme gift >:]</h2>
-    
-            <p>pick a gift:</p>
-            <div id="picker">
-                <label><input type="radio" name="gift" value="gift1.svg" checked><img src="gift1.svg" alt="Gift 1"></label>
-                <label><input type="radio" name="gift" value="gift2.svg"><img src="gift2.svg" alt="Gift 2"></label>
-                <label><input type="radio" name="gift" value="gift3.svg"><img src="gift3.svg" alt="Gift 3"></label>
-            </div>
-    
-            <label for="nameInput">your name</label>
-            <input id="nameInput" type="text" maxlength="30" required>
-    
-            <label for="messageInput">your message</label>
-            <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
-    
-            <p class="note">everyone who visits this page can read your message :]</p>
-    
-            <button type="submit">hang gift on tree :D</button>
-            <button type="button" id="formCancel" class="outline">cancel</button>
-        </form>
+        <div class="center">
+            <form id="form">
+                <h2>gimme gift >:]</h2>
+        
+                <p>pick epic gift:</p>
+                <div id="picker">
+                    <label><input type="radio" name="gift" value="gift1.svg" checked><img src="gift1.svg" alt="Gift 1"></label>
+                    <label><input type="radio" name="gift" value="gift2.svg"><img src="gift2.svg" alt="Gift 2"></label>
+                    <label><input type="radio" name="gift" value="gift3.svg"><img src="gift3.svg" alt="Gift 3"></label>
+                </div>
+        
+                <label for="nameInput">thine name</label>
+                <input id="nameInput" type="text" maxlength="30" required>
+        
+                <label for="messageInput">thine message</label>
+                <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
+        
+                <p class="note">EVERYONE will see your messege on this website :O</p>
+        
+                <button type="submit">hang da gift on da tree c:</button>
+                <button type="button" id="formCancel" class="outline">cancel</button>
+            </form>
+        </div>
     </dialog>
     <dialog id="readBox">
         <img id="readGift" alt="" width="80">
         <p id="readMessage"></p>
         <p id="readName" class="note"></p>
-        <button id="closeButton" class="outline">close</button>
+        <button id="closeButton" class="outline">nvm</button>
     </dialog>
     <div class="tree">
         <img id="treeImage" src="tree.svg" alt="tree">
