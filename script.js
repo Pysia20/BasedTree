@@ -33,6 +33,7 @@ let tapX = 0;
 let tapY = 0;
 let giftCount = 0;
 let placing = false;
+let addingNew = false;
 
 
 
@@ -49,11 +50,17 @@ function showGift(gift) {
         readName.textContent = "from " + gift.name;
         readBox.showModal();
     });
+
+    if(addingNew) {
+        image.classList.add("placed")
+    }
  
     tree.appendChild(image);
  
     giftCount = giftCount + 1;
     count.textContent = "gifts: " + giftCount;
+
+    image.classList.remove("placed")
 }
 
 notebook.on("child_added", function (snapshot) {
@@ -66,6 +73,7 @@ hangButton.addEventListener("click", function () {
     hint.hidden = false;
     hangButton.hidden = true;
     cancelButton.hidden = false;
+    tree.style.cursor = "pointer";
 });
  
 function stopPlacing() {
@@ -74,6 +82,7 @@ function stopPlacing() {
     hint.hidden = true;
     hangButton.hidden = false;
     cancelButton.hidden = true;
+    tree.style.cursor = "default";
 }
  
 cancelButton.addEventListener("click", stopPlacing);
@@ -91,6 +100,7 @@ tree.addEventListener("click", function (event) {
 
 form.addEventListener("submit", function (event) {
     event.preventDefault();
+    addingNew = true;
     const picture = form.querySelector("input[name='gift']:checked").value;
  
     notebook.push({

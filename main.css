@@ -49,10 +49,16 @@ body {
     position: absolute;
     width: 10%;
     transform: translate(-50%, -50%);
+    transition: transform 0.2s;
+}
+
+.placed {
+    transform: translate(-50%, -50%) scale(10);
 }
  
 .gift:hover {
     transform: translate(-50%, -50%) scale(1.2);
+    cursor: pointer;
 }
  
 #tree.placing .gift {
@@ -106,4 +112,9 @@ body {
     justify-content: center;
     width: 100%;
     height: 100%;
+}
+
+
+button:hover {
+    cursor: pointer;
 }
