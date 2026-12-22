@@ -13,6 +13,8 @@ body {
     height: 100vh;
     margin: 0;
     background-color: rgb(208, 231, 252);
+
+    overflow: hidden;
 }
 
 .tree {
@@ -124,7 +126,58 @@ button:hover {
     padding-right: 0.6rem;
 }
 
+.snow {
+    position: absolute;
+    top: 0;
+    left: 0;
+    animation: snow1 12s infinite;
+}
+
+
+
 @keyframes placeIt {
   from {transform: translate(-50%, -50%) scale(15);}
   to {transform: translate(-50%, -50%) scale(1);}
 }
+
+
+@keyframes snow1 {
+  from {transform: translate(0, -150%) rotate(0deg);}
+  to {transform: translate(500%, 4000%) rotate(800deg);}
+}
+
+@keyframes snow2 {
+  from {transform: translate(709%, -200%) rotate(0deg);}
+  to {transform: translate(993%, 4000%) rotate(800deg);}
+}
+
+@keyframes snow3 {
+  from {transform: translate(1011%, -350%) rotate(0deg);}
+  to {transform: translate(1999%, 4000%) rotate(800deg);}
+}
+
+@keyframes snow4 {
+  from {transform: translate(0, -150%) rotate(0deg);}
+  to {transform: translate(500%, 4000%) rotate(800deg);}
+}
+
+@keyframes snow5 {
+  from {transform: translate(0, -150%) rotate(0deg);}
+  to {transform: translate(500%, 4000%) rotate(800deg);}
+}
+
+@keyframes snow6 {
+  from {transform: translate(0, -150%) rotate(0deg);}
+  to {transform: translate(500%, 4000%) rotate(800deg);}
+}
+
+@keyframes snow7 {
+  from {transform: translate(0, -150%) rotate(0deg);}
+  to {transform: translate(500%, 4000%) rotate(800deg);}
+}
+
+@keyframes snow8 {
+  from {transform: translate(0, -150%) rotate(0deg);}
+  to {transform: translate(500%, 4000%) rotate(800deg);}
+}
+
