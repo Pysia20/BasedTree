@@ -130,9 +130,39 @@ button:hover {
     position: absolute;
     top: 0;
     left: 0;
-    animation: snow1 12s infinite;
 }
 
+#snow1 {
+    animation: snow1 10s infinite;
+}
+
+#snow2 {
+    animation: snow2 9s infinite;
+}
+
+#snow3 {
+    animation: snow3 11s infinite;
+}
+
+#snow4 {
+    animation: snow4 10s infinite;
+}
+
+#snow5 {
+    animation: snow5 9s infinite;
+}
+
+#snow6 {
+    animation: snow6 11s infinite;
+}
+
+#snow7 {
+    animation: snow7 14s infinite;
+}
+
+#snow8 {
+    animation: snow8 8s infinite;
+}
 
 
 @keyframes placeIt {
@@ -143,41 +173,41 @@ button:hover {
 
 @keyframes snow1 {
   from {transform: translate(0, -150%) rotate(0deg);}
-  to {transform: translate(500%, 4000%) rotate(800deg);}
+  to {transform: translate(2000%, 2000%) rotate(900deg);}
 }
 
 @keyframes snow2 {
   from {transform: translate(709%, -200%) rotate(0deg);}
-  to {transform: translate(993%, 4000%) rotate(800deg);}
+  to {transform: translate(1193%, 2000%) rotate(700deg);}
 }
 
 @keyframes snow3 {
   from {transform: translate(1011%, -350%) rotate(0deg);}
-  to {transform: translate(1999%, 4000%) rotate(800deg);}
+  to {transform: translate(1999%, 2000%) rotate(800deg);}
 }
 
 @keyframes snow4 {
-  from {transform: translate(0, -150%) rotate(0deg);}
-  to {transform: translate(500%, 4000%) rotate(800deg);}
+  from {transform: translate(2651%, -150%) rotate(0deg);}
+  to {transform: translate(467%, 2000%) rotate(600deg);}
 }
 
 @keyframes snow5 {
-  from {transform: translate(0, -150%) rotate(0deg);}
-  to {transform: translate(500%, 4000%) rotate(800deg);}
+  from {transform: translate(1739%, -250%) rotate(0deg);}
+  to {transform: translate(2327%, 2000%) rotate(800deg);}
 }
 
 @keyframes snow6 {
-  from {transform: translate(0, -150%) rotate(0deg);}
-  to {transform: translate(500%, 4000%) rotate(800deg);}
+  from {transform: translate(1543%, -200%) rotate(0deg);}
+  to {transform: translate(1007%, 2000%) rotate(500deg);}
 }
 
 @keyframes snow7 {
-  from {transform: translate(0, -150%) rotate(0deg);}
-  to {transform: translate(500%, 4000%) rotate(800deg);}
+  from {transform: translate(2828%, -350%) rotate(0deg);}
+  to {transform: translate(1494%, 2000%) rotate(760deg);}
 }
 
 @keyframes snow8 {
-  from {transform: translate(0, -150%) rotate(0deg);}
-  to {transform: translate(500%, 4000%) rotate(800deg);}
+  from {transform: translate(2087%, -100%) rotate(0deg);}
+  to {transform: translate(2515%, 2000%) rotate(800deg);}
 }
 
