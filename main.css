@@ -50,10 +50,7 @@ body {
     width: 10%;
     transform: translate(-50%, -50%);
     transition: transform 0.2s;
-}
-
-.placed {
-    transform: translate(-50%, -50%) scale(10);
+    animation-duration: 0.8s;
 }
  
 .gift:hover {
@@ -117,4 +114,17 @@ body {
 
 button:hover {
     cursor: pointer;
+}
+
+#cancelButton {
+    border-radius: 10px;
+    padding-top: 0.25rem;
+    padding-bottom: 0.25rem;
+    padding-left: 0.6rem;
+    padding-right: 0.6rem;
+}
+
+@keyframes placeIt {
+  from {transform: translate(-50%, -50%) scale(15);}
+  to {transform: translate(-50%, -50%) scale(1);}
 }

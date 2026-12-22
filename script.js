@@ -52,15 +52,14 @@ function showGift(gift) {
     });
 
     if(addingNew) {
-        image.classList.add("placed")
+        image.style.animationName = "placeIt"
+        addingNew = false
     }
  
     tree.appendChild(image);
  
     giftCount = giftCount + 1;
     count.textContent = "gifts: " + giftCount;
-
-    image.classList.remove("placed")
 }
 
 notebook.on("child_added", function (snapshot) {
